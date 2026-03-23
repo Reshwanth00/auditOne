@@ -1,0 +1,68 @@
+.container {
+    padding: 20px;
+}
+
+.title {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.inputRow {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.button {
+    padding: 10px 20px;
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #15803d;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.cardTitle {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.subText {
+    font-size: 13px;
+    color: gray;
+    margin-top: 5px;
+}
+
+.error {
+    color: red;
+}

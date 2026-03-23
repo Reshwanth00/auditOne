@@ -1,0 +1,17 @@
+# React
+frontend/node_modules/
+frontend/build/
+
+# Python
+venv/
+**/__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Env
+.env
+
+# Logs
+*.log

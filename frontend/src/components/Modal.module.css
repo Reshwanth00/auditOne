@@ -1,0 +1,198 @@
+/* 🔥 FULL SCREEN OVERLAY */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+    /* 🔥 important */
+}
+
+/* 🔥 MODAL BOX */
+.modal {
+    background: white;
+    width: 480px;
+    max-width: 90%;
+
+    border-radius: 14px;
+    padding: 20px;
+
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+
+    animation: fadeIn 0.2s ease;
+
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* 🔥 HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+/* CLOSE BUTTON */
+.close {
+    cursor: pointer;
+    font-size: 18px;
+    color: #6b7280;
+}
+
+.close:hover {
+    color: #111827;
+}
+
+/* 🔥 SMOOTH ENTRY */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+
+
+/* ACTIONS */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* BASE BUTTON */
+.btn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+/* PRIMARY (RUN) */
+.primaryBtn {
+    background: #2563eb;
+    color: white;
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primaryBtn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+/* SECONDARY (PREVIEW) */
+.secondaryBtn {
+    background: #f3f4f6;
+    color: #374151;
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.secondaryBtn:hover {
+    background: #e5e7eb;
+}
+
+/* CANCEL BUTTON */
+.cancelBtn {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    background: white;
+    color: #374151;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.cancelBtn:hover {
+    background: #f9fafb;
+}
+
+
+
+
+/* FORM */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* FORM GROUP */
+.formGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABEL */
+.label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+/* INPUT */
+.input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* TEXTAREA */
+.textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 14px;
+    min-height: 90px;
+    resize: none;
+}
+
+.textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}

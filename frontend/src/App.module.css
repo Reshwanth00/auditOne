@@ -1,0 +1,26 @@
+.container {
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6f8;
+    max-height: 100vh;
+}
+
+.header {
+    background: #1f2937;
+    color: white;
+    padding: 15px 20px;
+}
+
+.breadcrumb {
+    padding: 10px 20px;
+    background: #e5e7eb;
+}
+
+.link {
+    color: #2563eb;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.content {
+    padding: 20px;
+}
